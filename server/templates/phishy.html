@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Phishing Warning</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #fff0f0; color: #800000; text-align: center; padding: 50px; }
+        h1 { font-size: 32px; }
+        p { font-size: 18px; }
+        .url { font-weight: bold; word-break: break-all; }
+        .confidence { color: #333; }
+        a { color: blue; text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <h1>⚠ Phishing Alert ⚠</h1>
+    <p>The URL you tried to visit is potentially dangerous:</p>
+    <p class="url">{{ url }}</p>
+    <p>{{ message }}</p>
+    <p class="confidence">Confidence: {{ confidence }}</p>
+    <p><a href="javascript:history.back()">Go Back</a></p>
+</body>
+</html>
